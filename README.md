@@ -1,11 +1,11 @@
-<img src="https://banners.beyondco.de/Laravel%20Prerender.png?theme=light&packageManager=composer+require&packageName=codebar-ag%2Flaravel-prerender&pattern=circuitBoard&style=style_2&description=Integrate+Prerender.io+with+Laravel&md=1&showWatermark=0&fontSize=175px&images=template&widths=500&heights=500">
+<img src="https://banners.beyondco.de/Laravel%20Prerender.png?theme=light&packageManager=composer+require&packageName=agentsoftware%2Flaravel-prerender&pattern=circuitBoard&style=style_2&description=Integrate+Prerender.io+with+Laravel&md=1&showWatermark=0&fontSize=175px&images=template&widths=500&heights=500">
 
-[![Latest Version on Packagist](https://img.shields.io/packagist/v/codebar-ag/laravel-prerender.svg?style=flat-square)](https://packagist.org/packages/codebar-ag/laravel-prerender)
-[![Total Downloads](https://img.shields.io/packagist/dt/codebar-ag/laravel-prerender.svg?style=flat-square)](https://packagist.org/packages/codebar-ag/laravel-prerender)
-[![GitHub-Tests](https://github.com/codebar-ag/laravel-prerender/actions/workflows/run-tests.yml/badge.svg?branch=main)](https://github.com/codebar-ag/laravel-prerender/actions/workflows/run-tests.yml)
-[![GitHub Code Style](https://github.com/codebar-ag/laravel-prerender/actions/workflows/fix-php-code-style-issues.yml/badge.svg?branch=main)](https://github.com/codebar-ag/laravel-prerender/actions/workflows/fix-php-code-style-issues.yml)
-[![PHPStan](https://github.com/codebar-ag/laravel-prerender/actions/workflows/phpstan.yml/badge.svg)](https://github.com/codebar-ag/laravel-prerender/actions/workflows/phpstan.yml)
-[![Dependency Review](https://github.com/codebar-ag/laravel-prerender/actions/workflows/dependency-review.yml/badge.svg)](https://github.com/codebar-ag/laravel-prerender/actions/workflows/dependency-review.yml)
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/agentsoftware/laravel-prerender.svg?style=flat-square)](https://packagist.org/packages/agentsoftware/laravel-prerender)
+[![Total Downloads](https://img.shields.io/packagist/dt/agentsoftware/laravel-prerender.svg?style=flat-square)](https://packagist.org/packages/agentsoftware/laravel-prerender)
+[![GitHub-Tests](https://github.com/agentsoftware/laravel-prerender/actions/workflows/run-tests.yml/badge.svg?branch=main)](https://github.com/agentsoftware/laravel-prerender/actions/workflows/run-tests.yml)
+[![GitHub Code Style](https://github.com/agentsoftware/laravel-prerender/actions/workflows/fix-php-code-style-issues.yml/badge.svg?branch=main)](https://github.com/agentsoftware/laravel-prerender/actions/workflows/fix-php-code-style-issues.yml)
+[![PHPStan](https://github.com/agentsoftware/laravel-prerender/actions/workflows/phpstan.yml/badge.svg)](https://github.com/agentsoftware/laravel-prerender/actions/workflows/phpstan.yml)
+[![Dependency Review](https://github.com/agentsoftware/laravel-prerender/actions/workflows/dependency-review.yml/badge.svg)](https://github.com/agentsoftware/laravel-prerender/actions/workflows/dependency-review.yml)
 
 
 This package was developed to give you a quick start to integrate with the
@@ -47,7 +47,7 @@ using Prerender.io since the response always goes through your server.
 You can install the package via composer:
 
 ```shell
-composer require codebar-ag/laravel-prerender
+composer require agentsoftware/laravel-prerender
 ```
 
 If you want to make use of the Prerender.io service, add the following to your `.env` file:
@@ -89,7 +89,7 @@ This may be useful for your local development environment.
 You can publish the config file with:
 
 ```shell
-php artisan vendor:publish --provider="CodebarAg\LaravelPrerender\LaravelPrerenderServiceProvider"
+php artisan vendor:publish --provider="AgentSoftware\LaravelPrerender\LaravelPrerenderServiceProvider"
 ```
 
 Afterwards you can customize the Whitelist/Blacklist on your own.

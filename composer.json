@@ -1,12 +1,12 @@
 {
-    "name": "codebar-ag/laravel-prerender",
+    "name": "agentsoftware/laravel-prerender",
     "description": "Laravel middleware for prerendering javascript-rendered pages on the fly for SEO",
     "keywords": [
         "laravel",
         "prerender",
-        "codebar-ag"
+        "agentsoftware"
     ],
-    "homepage": "https://github.com/codebar-ag/Laravel-Prerender",
+    "homepage": "https://github.com/agentsoftware/Laravel-Prerender",
     "license": "MIT",
     "authors": [
         {
@@ -49,17 +49,17 @@
     },
     "autoload": {
         "psr-4": {
-            "CodebarAg\\LaravelPrerender\\": "src/"
+            "AgentSoftware\\LaravelPrerender\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "CodebarAg\\LaravelPrerender\\Tests\\": "tests/"
+            "AgentSoftware\\LaravelPrerender\\Tests\\": "tests/"
         }
     },
     "scripts": {
-        "test": "vendor/bin/phpunit",
-        "test-coverage": "vendor/bin/phpunit --coverage-html coverage",
+        "test": "vendor/bin/pest",
+        "test-coverage": "vendor/bin/pest --coverage-html coverage",
         "format": "vendor/bin/php-cs-fixer fix --allow-risky=yes --config=.php-cs-fixer.dist.php"
     },
     "config": {
@@ -72,7 +72,7 @@
     "extra": {
         "laravel": {
             "providers": [
-                "CodebarAg\\LaravelPrerender\\LaravelPrerenderServiceProvider"
+                "AgentSoftware\\LaravelPrerender\\LaravelPrerenderServiceProvider"
             ]
         }
     },

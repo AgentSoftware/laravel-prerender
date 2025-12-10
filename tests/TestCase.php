@@ -1,9 +1,9 @@
 <?php
 
-namespace CodebarAg\LaravelPrerender\Tests;
+namespace AgentSoftware\LaravelPrerender\Tests;
 
-use CodebarAg\LaravelPrerender\LaravelPrerenderServiceProvider;
-use CodebarAg\LaravelPrerender\PrerenderMiddleware;
+use AgentSoftware\LaravelPrerender\LaravelPrerenderServiceProvider;
+use AgentSoftware\LaravelPrerender\PrerenderMiddleware;
 use GuzzleHttp\Client;
 use Illuminate\Foundation\Http\Kernel;
 use Illuminate\Support\Facades\Route;

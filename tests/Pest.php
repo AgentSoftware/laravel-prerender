@@ -1,6 +1,6 @@
 <?php
 
-use CodebarAg\LaravelPrerender\Tests\TestCase;
+use AgentSoftware\LaravelPrerender\Tests\TestCase;
 use GuzzleHttp\Client;
 use GuzzleHttp\Exception\ConnectException;
 use GuzzleHttp\Handler\MockHandler;

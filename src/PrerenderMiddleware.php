@@ -1,6 +1,6 @@
 <?php
 
-namespace CodebarAg\LaravelPrerender;
+namespace AgentSoftware\LaravelPrerender;
 
 use Closure;
 use GuzzleHttp\Client as Guzzle;
@@ -128,7 +128,7 @@ class PrerenderMiddleware
     /**
      * Returns whether the request must be prerendered.
      */
-    private function shouldShowPrerenderedPage(Request $request): bool
+    protected function shouldShowPrerenderedPage(Request $request): bool
     {
         $userAgent = strtolower($request->server->get('HTTP_USER_AGENT'));
         $bufferAgent = $request->server->get('X-BUFFERBOT');
@@ -194,7 +194,7 @@ class PrerenderMiddleware
     /**
      * Prerender the page and return the Guzzle Response.
      */
-    private function getPrerenderedPageResponse(Request $request): ?ResponseInterface
+    protected function getPrerenderedPageResponse(Request $request): ?ResponseInterface
     {
         $headers = [
             'User-Agent' => $request->server->get('HTTP_USER_AGENT'),
@@ -229,7 +229,7 @@ class PrerenderMiddleware
     /**
      * Convert a Guzzle Response to a Symfony Response.
      */
-    private function buildSymfonyResponseFromGuzzleResponse(ResponseInterface $prerenderedResponse): Response
+    protected function buildSymfonyResponseFromGuzzleResponse(ResponseInterface $prerenderedResponse): Response
     {
         return (new HttpFoundationFactory)->createResponse($prerenderedResponse);
     }
@@ -237,7 +237,7 @@ class PrerenderMiddleware
     /**
      * Check whether one or more needles are in the given list
      */
-    private function isListed($needles, array $list): bool
+    protected function isListed($needles, array $list): bool
     {
         $needles = Arr::wrap($needles);
 
@@ -256,7 +256,7 @@ class PrerenderMiddleware
      * Generate the request URL to send to prerender. When useFullURL is false, the legacy URL
      * generation logic is used
      */
-    private function generatePrerenderUrl(Request $request): string
+    protected function generatePrerenderUrl(Request $request): string
     {
         if ($this->useFullURL) {
             return $request->fullUrl();
